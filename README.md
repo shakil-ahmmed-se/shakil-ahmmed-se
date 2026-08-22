@@ -6,8 +6,22 @@
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=F7BF6E&random=false&width=435&lines=Software+Developer;Full+Stack+developer;Web+Application+Developer;Dreamer)](https://git.io/typing-svg)
 
-Welcome to my GitHub profile!  
-I'm a passionate software engineer with expertise in building web applications using modern technologies. I love coding, learning new things, and sharing knowledge with the community.
+## 👋 About Me
+ 
+I'm a full-stack developer focused on building **scalable, production-grade web applications** — from responsive frontends to well-architected backend systems. My core stack centers on **JavaScript/TypeScript, React, Next.js, Node.js/NestJS, Express, Prisma, and PostgreSQL**, with real-time features powered by WebSockets.
+ 
+Right now I'm deepening my grasp of **backend architecture and algorithms** to build toward senior-level engineering roles. I enjoy taking a problem apart, designing a clean solution, and shipping it.
+ 
+```txt
+const shakil = {
+  role: "Full-Stack Developer",
+  stack: ["JavaScript", "TypeScript", "React", "Next.js", "Node.js", "NestJS", "PostgreSQL"],
+  currentlyLearning: ["System Design", "Advanced Algorithms"],
+  funFact: "Debugs in his sleep, occasionally on purpose"
+};
+```
+ 
+<br/>
 
 # *Connect with me*
 
